@@ -1,0 +1,6 @@
+# Les scénarii du marsupilami :
+
+Des  bucherons  clandestins  ont  réussi a  pénétrer  dans  le  sanctuaire  des  marsupilamis  et  ont realisé une coupe clandestine des arbres aux alentours du plan d’eau où vit XFC.678.F9 ; vousetes chargés d’évaluer par la modélisation les impacts potentiels de la présence et de l’activité des bucherons sur l’ecologie du plan d’eau et sur la croissance du marsupilami.   Le nombre
+de bucherons aux abords du lac a été compte presque toute les semaines.  Vous trouverez les resultats du comptage sur Moodle. Chaque binome devra modeliser et analyser les resultats de l’un des scenarios suivants. Pour ce faire vous devrez dans un premier temps etablir une methodologie pour representer de façon continue la perturbation que vous traiterez.  Dans un second temps vous introduirez la perturbation en tant que variable forc ̧ante de votre modèle.
+
+La coupe des arbres proches des berges provoque une augmentation brusque de l’intensité lumineuse dans les eaux de l’étang, par la suite on assite à une décroissance progressive liée a la repousse.  Des scientifiques ont effectué des mesures tous les ans de l’intensité lumineuse aux abords du plan d’eau sur lesquelles vous vous baserez pour votre travail. Ces mesures sont disponibles sur Moodle.
